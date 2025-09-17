@@ -23,8 +23,8 @@ public class MantraController {
     public List<Mantra> getAllmantras(){
         return mantraService.getAllMantra();
     }
-    @GetMapping("/{id}")
-    public Mantra getMantraById(@PathVariable Long mantraId){
+    @GetMapping("/mantra/")
+    public Mantra getMantraById(@RequestParam Long mantraId){
         return mantraService.getMantraById(mantraId);
     }
 
